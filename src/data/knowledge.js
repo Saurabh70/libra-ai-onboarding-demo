@@ -1,0 +1,203 @@
+export const knowledgeCategories = [
+  {
+    id: "templates",
+    name: "Role templates",
+    blurb: "What every role needs on Day 1 — Libra fans these out into HRMS, Slack, IT and Calendar steps.",
+  },
+  {
+    id: "team",
+    name: "Team & roster",
+    blurb: "Who reports to whom, who joined when. Used to pick managers, peers, and the right buddy.",
+  },
+  {
+    id: "tools",
+    name: "Tools & access",
+    blurb: "Per-role tool requirements — drives the IT ticket contents and access provisioning.",
+  },
+  {
+    id: "policies",
+    name: "Policies",
+    blurb: "Current company policies. Attached to welcome emails and surfaced when relevant.",
+  },
+  {
+    id: "training",
+    name: "Training",
+    blurb: "Mandatory courses and role-specific tracks. Drives LMS enrollment and Day-3/14 nudges.",
+  },
+  {
+    id: "indexes",
+    name: "Live indexes",
+    blurb: "Auto-built indexes that refresh continuously — calendars, on-call rotations, project assignments.",
+  },
+];
+
+export const knowledgeDocs = [
+  {
+    name: "onboarding_template_swe.md",
+    category: "templates",
+    icon: "FileText",
+    summary: "Software Engineer onboarding template",
+    snippet:
+      "SWEs require: HRMS profile, Google Workspace, IT kit (laptop + GitHub + AWS + Figma + VS Code), Slack channels, Security 101, Code of Conduct, Engineering Standards, manager 1:1, team lunch, buddy.",
+    chunks: 12,
+    lastIndexed: "2 hours ago",
+    usedFor: ["HRMS profile creation", "IT setup ticket", "Training enrollment"],
+    status: "fresh",
+  },
+  {
+    name: "onboarding_template_designer.md",
+    category: "templates",
+    icon: "FileText",
+    summary: "Product Designer onboarding template",
+    snippet:
+      "Designers require: Figma org seat, Notion workspace, Adobe CC license, Loom Pro, design-systems handbook, weekly crit invite, manager 1:1.",
+    chunks: 9,
+    lastIndexed: "1 day ago",
+    usedFor: ["IT setup ticket", "Training enrollment"],
+    status: "fresh",
+  },
+  {
+    name: "onboarding_template_pm.md",
+    category: "templates",
+    icon: "FileText",
+    summary: "Product Manager onboarding template",
+    snippet:
+      "PMs require: Linear seat, Amplitude access, customer-call recordings, roadmap doc edit access, weekly product review, founder shadow on Day 3.",
+    chunks: 8,
+    lastIndexed: "3 days ago",
+    usedFor: ["IT setup ticket", "Calendar scheduling"],
+    status: "fresh",
+  },
+  {
+    name: "team_roster.json",
+    category: "team",
+    icon: "Users",
+    summary: "Team roster and recent joiners",
+    snippet:
+      "{ engineering: [{ name: 'Vikram Iyer', role: 'EM', tenure: '3y' }, { name: 'Rahul Mehta', role: 'SWE', joined: 'Jan 2026' }, ...] } — used to pick buddies (recent joiners, same role/team).",
+    chunks: 24,
+    lastIndexed: "5 minutes ago",
+    usedFor: ["Buddy assignment", "Manager lookup", "Team channel routing"],
+    status: "live",
+  },
+  {
+    name: "org_chart.json",
+    category: "team",
+    icon: "Users",
+    summary: "Organisation reporting structure",
+    snippet:
+      "Hierarchical map of every reporting line. Resolves 'reports to Vikram' to a specific manager record, surfaces skip-level for the 30-day check-in.",
+    chunks: 6,
+    lastIndexed: "1 hour ago",
+    usedFor: ["Manager lookup", "Skip-level scheduling"],
+    status: "fresh",
+  },
+  {
+    name: "engineering_tools.md",
+    category: "tools",
+    icon: "Wrench",
+    summary: "Engineering team tool requirements",
+    snippet:
+      "Required: GitHub Enterprise (org: company-eng), AWS console (read-only Day 1, write after security training), Figma editor seat, VS Code Pro license, MacBook Pro 14\" 36GB, YubiKey for SSO.",
+    chunks: 7,
+    lastIndexed: "12 hours ago",
+    usedFor: ["IT ticket items", "License count tracking"],
+    status: "fresh",
+  },
+  {
+    name: "design_tools.md",
+    category: "tools",
+    icon: "Wrench",
+    summary: "Design team tool requirements",
+    snippet:
+      "Required: Figma editor + Dev Mode, Adobe Creative Cloud (full), Notion editor, Loom Pro, MacBook Pro 14\" with 1TB, Wacom tablet on request.",
+    chunks: 5,
+    lastIndexed: "2 days ago",
+    usedFor: ["IT ticket items"],
+    status: "fresh",
+  },
+  {
+    name: "wfh_policy_v3.md",
+    category: "policies",
+    icon: "Shield",
+    summary: "Work-from-home policy (March 2026)",
+    snippet:
+      "3 days office (Tue/Wed/Thu), 2 days remote. First 30 days fully on-site recommended for new joiners. Office address, parking, and visitor pass instructions attached.",
+    chunks: 4,
+    lastIndexed: "6 days ago",
+    usedFor: ["Welcome email attachments", "Day-1 checklist"],
+    status: "fresh",
+  },
+  {
+    name: "code_of_conduct.md",
+    category: "policies",
+    icon: "Shield",
+    summary: "Company code of conduct",
+    snippet:
+      "Expectations on respectful behaviour, anti-harassment, conflicts of interest, IP ownership, off-boarding requirements. Acknowledgement required by Day 7.",
+    chunks: 11,
+    lastIndexed: "2 weeks ago",
+    usedFor: ["Welcome email", "Mandatory acknowledgement on Day 7"],
+    status: "stale",
+  },
+  {
+    name: "security_policy.md",
+    category: "policies",
+    icon: "Shield",
+    summary: "Information security policy",
+    snippet:
+      "MFA mandatory, hardware key for production access, no client data on personal devices, incident reporting protocol, quarterly access review.",
+    chunks: 9,
+    lastIndexed: "3 days ago",
+    usedFor: ["Welcome email", "Security 101 enrollment"],
+    status: "fresh",
+  },
+  {
+    name: "compliance_training.md",
+    category: "training",
+    icon: "GraduationCap",
+    summary: "Mandatory training catalogue",
+    snippet:
+      "All new joiners must complete Security 101 (1h), Code of Conduct (45m), and role-specific Engineering Standards (2h) within 14 days. Tracked in LMS.",
+    chunks: 6,
+    lastIndexed: "1 day ago",
+    usedFor: ["LMS enrollment", "Day-3 + Day-14 reminders"],
+    status: "fresh",
+  },
+  {
+    name: "calendar_index/vikram_iyer",
+    category: "indexes",
+    icon: "Calendar",
+    summary: "Vikram's calendar availability",
+    snippet:
+      "Indexed busy/free slots for the next 14 days. Free May 12: 10:00–11:30, 14:30–16:00. Blocked: standup 11:30–12:30, eng director 1:1 16:00–17:00.",
+    chunks: 14,
+    lastIndexed: "30 seconds ago",
+    usedFor: ["Manager 1:1 scheduling", "Skip-level scheduling"],
+    status: "live",
+  },
+  {
+    name: "calendar_index/team_engineering",
+    category: "indexes",
+    icon: "Calendar",
+    summary: "Engineering team free-time matrix",
+    snippet:
+      "Pivot of every engineer's free/busy across the next 7 days. Used to find a team-wide lunch slot or schedule onboarding tools-walkthrough with the right peer.",
+    chunks: 21,
+    lastIndexed: "2 minutes ago",
+    usedFor: ["Team lunch scheduling", "Tools walkthrough"],
+    status: "live",
+  },
+  {
+    name: "oncall_rotation.json",
+    category: "indexes",
+    icon: "Calendar",
+    summary: "On-call rotation (rolling 30 days)",
+    snippet:
+      "Avoid scheduling new-joiner shadowing with anyone currently on-call. Rotation: Rahul (this week), Aditi (next week), Karan (week 3).",
+    chunks: 4,
+    lastIndexed: "10 minutes ago",
+    usedFor: ["Buddy assignment guardrail", "Shadow scheduling"],
+    status: "live",
+  },
+];

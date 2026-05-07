@@ -1,0 +1,51 @@
+export const tools = [
+  {
+    name: "HRMS",
+    vendor: "Keka",
+    icon: "Users",
+    capabilities: ["create_employee", "get_employee", "get_team", "update_status"],
+    lastUsed: "2s ago",
+  },
+  {
+    name: "Google Workspace",
+    vendor: "Google",
+    icon: "Mail",
+    capabilities: ["create_email", "create_folder", "share_document", "add_to_group"],
+    lastUsed: "4s ago",
+  },
+  {
+    name: "Slack",
+    vendor: "Slack",
+    icon: "Hash",
+    capabilities: ["add_to_channels", "send_message", "send_dm", "create_channel"],
+    lastUsed: "6s ago",
+  },
+  {
+    name: "Jira",
+    vendor: "Atlassian",
+    icon: "Ticket",
+    capabilities: ["create_ticket", "get_ticket_status", "update_ticket", "add_comment"],
+    lastUsed: "8s ago",
+  },
+  {
+    name: "Google Calendar",
+    vendor: "Google",
+    icon: "Calendar",
+    capabilities: ["create_event", "get_availability", "find_slot", "send_invite"],
+    lastUsed: "10s ago",
+  },
+  {
+    name: "LMS",
+    vendor: "internal",
+    icon: "GraduationCap",
+    capabilities: ["enroll_user", "get_progress", "get_required_courses", "send_reminder"],
+    lastUsed: "11s ago",
+  },
+  {
+    name: "Email",
+    vendor: "SendGrid",
+    icon: "Send",
+    capabilities: ["send_email", "send_template_email", "track_delivery"],
+    lastUsed: "12s ago",
+  },
+];
